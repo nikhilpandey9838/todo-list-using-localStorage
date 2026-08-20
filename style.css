@@ -1,0 +1,481 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    min-height: 100vh;
+    width: 100%;
+
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 60px 20px;
+
+    background-color: #f5f5f5;
+    color: #222;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+h1 {
+    margin-bottom: 30px;
+
+    font-size: 42px;
+    letter-spacing: 2px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   INPUT BOX
+========================= */
+
+.input-box {
+    width: 100%;
+    max-width: 650px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+#inp {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 12px 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition:
+        border 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+#inp:focus {
+    border-color: #555;
+
+    box-shadow:
+        0 0 5px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    padding: 11px 18px;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition:
+        transform 0.15s ease,
+        opacity 0.15s ease;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+
+/* =========================
+   THEME SELECT
+========================= */
+
+#theme-pref {
+    margin-top: 15px;
+
+    padding: 10px 12px;
+
+    border-radius: 7px;
+    border: 1px solid #ccc;
+
+    cursor: pointer;
+
+    background-color: white;
+}
+
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+#sml {
+    margin-top: 10px;
+
+    display: none;
+
+    color: red;
+
+    text-align: center;
+}
+
+
+/* =========================
+   TODO LIST
+========================= */
+
+#ul-list {
+    width: 100%;
+    max-width: 650px;
+
+    margin-top: 35px;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+
+/* =========================
+   TODO ITEM
+========================= */
+
+.lis {
+    width: 100%;
+    min-height: 55px;
+
+    margin-top: 12px;
+
+    padding: 10px 15px;
+
+    display: flex;
+    align-items: center;
+
+    border-radius: 10px;
+
+    background-color: #ffffff;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.2s ease,
+        background-color 0.3s ease;
+}
+
+.lis:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   CHECKBOX
+========================= */
+
+.check {
+    width: 18px;
+    height: 18px;
+
+    flex-shrink: 0;
+
+    margin-right: 12px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   TASK TEXT
+========================= */
+
+.lis {
+    font-size: 16px;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   EDIT BUTTON
+========================= */
+
+.edt {
+    margin-left: auto;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+.delbtn {
+    margin-left: 10px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   COMPLETED TASK
+========================= */
+
+.tgl {
+    text-decoration: line-through;
+
+    opacity: 0.55;
+}
+
+
+/* =========================
+   DARK THEME
+========================= */
+
+.dark {
+    background-color: #121212;
+
+    color: #f5f5f5;
+}
+
+
+/* =========================
+   DARK INPUT
+========================= */
+
+.dark #inp {
+    background-color: #1e1e1e;
+
+    color: white;
+
+    border-color: #444;
+}
+
+.dark #inp::placeholder {
+    color: #aaa;
+}
+
+
+/* =========================
+   DARK SELECT
+========================= */
+
+.dark #theme-pref {
+    background-color: #1e1e1e;
+
+    color: white;
+
+    border-color: #444;
+}
+
+
+/* =========================
+   DARK TODO
+========================= */
+
+.dark .lis {
+    background-color: #1e1e1e;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 45px 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .input-box {
+        max-width: 600px;
+    }
+
+    #ul-list {
+        max-width: 600px;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 35px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+
+        margin-bottom: 25px;
+    }
+
+    .input-box {
+        width: 100%;
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+    }
+
+    #inp {
+        width: 100%;
+
+        flex: 1 0 100%;
+    }
+
+    #btn,
+    #clr-btn {
+        flex: 1;
+    }
+
+    #theme-pref {
+        margin-top: 15px;
+    }
+
+    #ul-list {
+        margin-top: 30px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 400px) {
+
+    body {
+        padding: 25px 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+
+        letter-spacing: 1px;
+    }
+
+    .input-box {
+        gap: 8px;
+    }
+
+    #inp {
+        padding: 11px 12px;
+
+        font-size: 15px;
+    }
+
+    #btn,
+    #clr-btn {
+        padding: 10px 12px;
+
+        font-size: 13px;
+    }
+
+    #theme-pref {
+        width: 100%;
+
+        margin-top: 12px;
+    }
+
+    #ul-list {
+        margin-top: 25px;
+    }
+
+    .lis {
+        padding: 10px;
+
+        font-size: 14px;
+    }
+
+    .check {
+        width: 16px;
+        height: 16px;
+
+        margin-right: 8px;
+    }
+
+    .edt,
+    .delbtn {
+        padding: 8px 9px;
+
+        font-size: 12px;
+    }
+
+    .delbtn {
+        margin-left: 6px;
+    }
+}
+
+
+/* =========================
+   VERY SMALL DEVICES
+========================= */
+
+@media (max-width: 320px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .lis {
+        flex-wrap: wrap;
+
+        gap: 8px;
+    }
+
+    .edt {
+        margin-left: auto;
+    }
+
+    .delbtn {
+        margin-left: 0;
+    }
+}
